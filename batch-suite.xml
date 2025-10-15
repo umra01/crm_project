@@ -1,0 +1,10 @@
+
+<suite name="Suite">
+  <test  name="Test">
+    <classes>
+      <class name="typesOfExecution.Demo2Test"/>
+      <class name="typesOfExecution.Demo3Test"/>
+      <class name="typesOfExecution.Demo1Test"/>
+    </classes>
+  </test> 
+</suite> 

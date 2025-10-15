@@ -1,0 +1,19 @@
+
+<suite name="Suite">
+
+	<groups>
+		<run>
+			<exclude name=""></exclude>
+		</run>
+	</groups>
+	
+  <test  name="Test">
+    <classes>
+      
+      <class name="typesOfExecution.Demo5Test"/>
+      
+      <class name="typesOfExecution.Demo4Test"/>
+      
+    </classes>
+  </test> 
+</suite>

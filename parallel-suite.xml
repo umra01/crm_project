@@ -1,0 +1,22 @@
+
+
+<suite parallel="tests" name="Suite">
+  <test  parallel="tests" name="TestRunner1">
+    <classes>
+     	 <class name="typesOfExecution.Demo1Test"/>
+    </classes>
+  </test> 
+  
+  <test parallel="tests" name="TestRunner2">
+  	<classes>
+  		 <class name="typesOfExecution.Demo2Test"/>
+  	</classes>
+  </test>
+  
+  <test parallel="tests" name="TestRunner3">
+  	<classes>
+  		 <class name="typesOfExecution.Demo3Test"/>
+  	</classes>
+  </test>
+  
+</suite> 
